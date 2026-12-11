@@ -1,0 +1,4 @@
+interface:
+  display_name: Humanizer Tools
+  short_description: Edit prose for common AI-writing patterns
+  default_prompt: Rewrite this text so it reads like a person wrote it while preserving every claim.
